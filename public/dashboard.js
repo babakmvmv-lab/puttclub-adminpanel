@@ -53,6 +53,11 @@
         M('academy-settings', 'تنظیمات آکادمی', 'gear', 'نام، لوگو، دامنه و پس‌زمینه‌ها', 'mgmt', 'academy'),
         M('players', 'بازیکنان', 'players', 'فرم جامع، عکس، یوزر و وضعیت', 'mgmt', 'players'),
         M('programs', 'دوره‌ها', 'book', 'دوره‌ها و تمرین‌های آموزشی', 'mgmt', 'programs'),
+        M('rules-course', 'آموزش قوانین گلف', 'book', 'درس‌های مرحله‌ای، آزمون و گواهی دیجیتال', 'training'),
+        M('academy-courses', 'مدیریت دوره‌های قوانین', 'book', 'فهرست دوره‌ها و تنظیمات مستقل هر دوره', 'training', 'courses'),
+        M('academy-certificates', 'مدارک آکادمی', 'trophy', 'مدیریت و صدور مدارک کارکنان و مدرسین', 'training', 'certificates'),
+        M('certificate-design', 'طراحی مدرک', 'palette', 'طراحی مدرک اختصاصی برای هر دوره', 'training', 'design'),
+        M('member-logs', 'لاگ هر عضو', 'chart', 'پروندهٔ تلاش‌ها و مدارک هر عضو', 'training', 'member-logs'),
         M('calendar', 'تقویم', 'calendar', 'رویدادها و زمان‌بندی', 'mgmt', 'calendar'),
         M('reception', 'رسپشن', 'bell', 'لابی و رسپشن آکادمی', 'mgmt', 'reception')
       ]

@@ -21,6 +21,8 @@
       if (page === 'mgmt' && tab) {
         var t = document.querySelector('.mgmt-tab[data-tab="' + String(tab).replace(/[^a-z0-9_-]/gi, '') + '"]');
         if (t && !t.classList.contains('on')) t.click();
+      } else if (page === 'training' && tab && window.GA_RULES_ACADEMY && GA_RULES_ACADEMY.openAdminSection) {
+        GA_RULES_ACADEMY.openAdminSection(tab);
       }
     } finally { opening = false; }
     var v = $('#view'); if (v) v.scrollTop = 0;
