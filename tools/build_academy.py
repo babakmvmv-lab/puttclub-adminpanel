@@ -79,7 +79,7 @@ def main():
     # Runtime assets — same set the panel sync workflow publishes.
     for name in ('mis_sat.webp', 'mis_topo.webp'):
         copy(os.path.join(assets, name), os.path.join(out_dir, name))
-    for name in ('puttclub_logo.webp', 'puttclub_certificate_logo.webp', 'puttclub_favicon.webp'):
+    for name in ('puttclub_logo.webp', 'puttclub_certificate_logo.webp', 'puttclub_elham_signature.webp', 'puttclub_babak_signature.webp', 'puttclub_paper_texture.webp', 'puttclub_favicon.webp'):
         copy(os.path.join(src, 'source', 'assets', name), os.path.join(out_dir, 'source', 'assets', name))
     img_root = os.path.join(assets, 'images')
     n = 0
